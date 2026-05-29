@@ -7,7 +7,7 @@ from collections import defaultdict
 from datetime import datetime
 import pytz
 
-API_KEY = "uIHr0yJWrGOl2FbQBl2uib65Fh1b9fN7"
+API_KEY = "x"
 
 app = FastAPI()
 
